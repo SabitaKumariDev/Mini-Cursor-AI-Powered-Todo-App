@@ -1,7 +1,8 @@
 # 🧠 Mini-Cursor: AI-Powered Todo App
 
 An AI-driven productivity tool that transforms plain-English commands into structured, actionable tasks.  
-Built with **FastAPI (Python)** and **React (Vite + TypeScript)**, this project demonstrates how to **create, build, and use your own AI tool** — inspired by my [Medium article](https://medium.com/@sabita2025/how-to-build-create-and-use-your-own-ai-tool-84b0f0612eb0).
+Built with **FastAPI (Python)** and **React (Vite + TypeScript)**, this project demonstrates how to **create, build, and use your own AI tool** 
+My [Medium article](https://medium.com/@sabita2025/how-to-build-create-and-use-your-own-ai-tool-84b0f0612eb0).
 
 ---
 
